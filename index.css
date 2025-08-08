@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+}
+
+.header {
+    
+    padding: 12px 80px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: #F1F1F1;
+    gap: 748px;
+}
+.logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.menu button {
+    border: none;
+    padding: 10px 12px;
+}
+
+.button4 button {
+    background: #081E341F;
+    border-radius: 100px;
+}
+
+.description {
+    display: flex;
+    flex-direction: row;
+    padding: 100px 80px;
+    background-color: #F1F1F1;
+    width: 100%;
+    gap: 165px;
+}
+
+.description .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 495px;
+    gap: 48px;
+}
+
+.description .info button {
+    height: 50px;
+    width: 144px;
+    border-radius: 100px;
+    color: #FFFFFF;
+    background-color: #712FFF;
+    border: none;
+}
+
+.how-it-works {
+    width: 100%;
+    background-color: #E1DEE7;
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 86px;
+}
+
+.how-it-works .info {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    justify-content: center;
+    text-align: center;
+}
+
+.how-it-works .frame18 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.input {
+    width: 100%;
+    background-color: #F1F1F1;
+    padding: 100px 80px;
+}
+
+.input .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.input .info .text {
+    border-radius: 12px;
+    margin: 0;
+    border: 1px solid #E1DEE7;
+    height: 50px;
+}
+
+.input .info button {
+    display: inline;
+    height: 50px;
+    width: 144px;
+    border-radius: 100px;
+    color: #FFFFFF;
+    background-color: #712FFF;
+    border: none;
+}
+
+.cv {
+    width: 100%;
+    background-color: #F1F1F1;
+    padding: 100px 80px;
+}
+
+.cv .content img {
+    border-radius: 32px;
+}
+
+
+.kanit-thin {
+    font-family: "Kanit", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+  }
+  
+  .kanit-extralight {
+    font-family: "Kanit", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+  }
+  
+  .kanit-light {
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+  }
+  
+  .kanit-regular {
+    font-family: "Kanit", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .kanit-medium {
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+  .kanit-semibold {
+    font-family: "Kanit", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+  }
+  
+  .kanit-bold {
+    font-family: "Kanit", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  .kanit-extrabold {
+    font-family: "Kanit", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+  }
+  
+  .kanit-black {
+    font-family: "Kanit", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+  }
+  
+  .kanit-thin-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+  }
+  
+  .kanit-extralight-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+  }
+  
+  .kanit-light-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+  }
+  
+  .kanit-regular-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  .kanit-medium-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+  }
+  
+  .kanit-semibold-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+  }
+  
+  .kanit-bold-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+  }
+  
+  .kanit-extrabold-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+  }
+  
+  .kanit-black-italic {
+    font-family: "Kanit", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+  }
+  
